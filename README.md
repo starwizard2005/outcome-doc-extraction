@@ -1,7 +1,5 @@
 # Document Extraction Service
 
-**Role applied for: AI/ML Developer.** Candidate: Achyuth Harikrishna Warrier, roll no. 230052.
-
 A service that takes one document (PDF, DOCX, XLSX or CSV) and a field list, and returns the extracted values,
 with citations and confidence, in the contract format. See [DESIGN.md](DESIGN.md) for the decisions and trade-offs.
 
